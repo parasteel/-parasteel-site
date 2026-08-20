@@ -1,0 +1,10 @@
+# Anciennes URLs Google Sites / variantes
+/nos-r%C3%A9alisations /realisations/ 301
+/nos-réalisations /realisations/ 301
+/nos-realisations /realisations/ 301
+/nos-services /services/ 301
+/qui-sommes-nous /a-propos/ 301
+/contactez-nous /contact/ 301
+/devis /contact/#devis 301
+
+# Canonicalisation www -> apex sera gérée dans Cloudflare après connexion du domaine.

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parasteel.fr/sitemap.xml
+
+Sitemap: https://parasteel.fr/sitemap-images.xml
