@@ -1,0 +1,31 @@
+name: Importer le site V4.1
+
+on:
+  push:
+    branches:
+      - site-v4-1-google-ads
+    paths:
+      - 'ParaSteel-V4.1-PRET-A-PUBLIER.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Décompresser le site
+        run: |
+          unzip -o ParaSteel-V4.1-PRET-A-PUBLIER.zip -d .
+          rm ParaSteel-V4.1-PRET-A-PUBLIER.zip
+
+      - name: Enregistrer les fichiers du site
+        run: |
+          git config user.name "ParaSteel automation"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Importer le site ParaSteel V4.1" || exit 0
+          git push
